@@ -10,3 +10,5 @@ This repository is aimed at testing the building of python modules from a comple
     * Information on what system(s) this code has been tested on
 * MANIC model guide
     * Information on the model used - what is it, and how to compile and run it
+* Library module creation guide
+    * Information on how to create library module.
