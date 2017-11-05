@@ -12,3 +12,5 @@ This repository is aimed at testing the building of python modules from a comple
     * Information on the model used - what is it, and how to compile and run it
 3. Library module creation guide
     * Information on how to create library module.
+4. Python module creation guide
+    * Information on creating the python modules using f2py 
