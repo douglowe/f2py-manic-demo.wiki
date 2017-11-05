@@ -6,9 +6,9 @@ This repository is aimed at testing the building of python modules from a comple
 
 ## Table of Contents
 
-* OS Environment Information
+1. OS Environment Information
     * Information on what system(s) this code has been tested on
-* MANIC model guide
+2. MANIC model guide
     * Information on the model used - what is it, and how to compile and run it
-* Library module creation guide
+3. Library module creation guide
     * Information on how to create library module.
