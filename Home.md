@@ -14,5 +14,7 @@ This repository is aimed at testing the building of python modules from a comple
     * Information on how to create library module.
 4. Python module creation guide
     * Information on creating the python modules using f2py
-5. Debugging mixed code
+5. Simple Python script to call module
+    * Simple script to replicate the functionality of the fortran program 
+6. Debugging mixed code
     * Guidance on debugging fortran code within mixed code modules
